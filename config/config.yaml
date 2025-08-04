@@ -1,0 +1,10 @@
+kafka:
+  topic: transport_data
+  bootstrap_servers: "pkc-l7pr2.ap-south-1.aws.confluent.cloud:9092"  # Replace with your actual broker
+
+transportapi:
+  base_url: "https://transportapi.com/v3/uk/train/station/"
+  station_code: "WAT"
+
+pinecone:
+  index_name: transport-assistant
